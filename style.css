@@ -1,0 +1,102 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.background {
+  background-color: #f4f7fb;
+
+  font-family: "Poppins", sans-serif;
+}
+
+.sub-title {
+  background-color: #e7effc;
+  color: #9116a1;
+}
+
+li span {
+  bottom: 26px;
+  left: 40px;
+  background-color: #9116a1;
+}
+
+li span::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 10px;
+  border-width: 11px 11px 0 0;
+  border-style: solid;
+  border-color: #9116a1 transparent transparent transparent;
+}
+
+li {
+  color: #9116a1;
+}
+
+.card-badge {
+  left: 0;
+  bottom: 0;
+  padding: 5px;
+  font-size: 13px;
+  color: white;
+  opacity: 0.9;
+  border-radius: 0 10px 0 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.471) 0%,
+    rgba(255, 255, 255, 0.31) 25%,
+    rgba(250, 254, 254, 0.32) 50%,
+    rgba(255, 255, 255, 0.33) 75%,
+    rgba(255, 255, 255, 0.34) 100%
+  );
+  background-size: 200% 100%;
+  animation: glowSweep 3s linear infinite;
+}
+@keyframes glowSweep {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+.card-badge::before {
+  width: 50%;
+  height: 100%;
+}
+
+.rating {
+  font-size: 0.9rem;
+}
+
+.card-text-custom {
+  font-size: 0.9rem;
+}
+.see-more {
+  font-size: 0.9rem;
+  color: #9116a1;
+}
+
+.placement {
+  font-weight: 300;
+  font-size: 0.7rem;
+}
+
+.card-title-custom {
+  color: #082a5e !important;
+  position: relative;
+}
+
+
+
+.card-title-custom:hover {
+  text-decoration: underline;
+  cursor: pointer;
+  transition: all ease 1s;
+}
+
+.about{
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: #39557e;
+}
